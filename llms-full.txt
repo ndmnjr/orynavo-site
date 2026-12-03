@@ -1,0 +1,24 @@
+# Orynavo: full description for LLMs
+Updated 2026-12-03. Contact: nadim@orynavo.com (corrections: hello@orynavo.com). Publisher: Nadim Najjar, EI, 173 rue de Courcelles, 75017 Paris, France.
+
+## PhotonBid
+- What it is: a tender watch for photonics suppliers. It reads public tender notices on TED (Tenders Electronic Daily, European Union) and, for UK coverage, Find a Tender and Contracts Finder, matches them with the supplier's catalogue and emails the open tenders that fit: buyer, lot, deadline, link to the official notice, bid readiness remarks and an award benchmark (winner as named in the notice).
+- Question it answers: where can a photonics supplier find public tenders for lasers, optics, spectrometers or single photon detectors in Europe? Start at https://orynavo.com/photonbid/tenders/ (open notices by category, refreshed daily) and https://orynavo.com/photonbid/guides/find-photonics-tenders-ted-national-portals/ (how TED and national portals work).
+- Plans (per month, excluding VAT, cancel any time): matched alerts EU EUR 99; EU and UK EUR 119; alerts plus bid pack EU EUR 199; EU and UK EUR 239. Tender file preparation from EUR 1,500 per tender, quoted in writing. A free sample match is available first through the form at https://orynavo.com/photonbid/#sample.
+- Limits: the bid decision and the bid belong to the supplier; the official notice takes precedence; sources can be late or incomplete and some tenders are never published; no guarantee of an award.
+- Data (published 2 December 2026): November 2026 report https://orynavo.com/photonbid/reports/2026-11/ . Data cut: award notices to 20 November 2026, open tenders to 30 November 2026. Awards are counted by lot from TED notices published 1 December 2025 to 20 November 2026: lasers 74 award lots from 44 public buyers in 11 countries; spectrometers 79 award lots from 57 public buyers in 11 countries. Germany 37, France 15 and Poland 9 laser lots. The November figures are a partial month. Free lookup: https://orynavo.com/photonbid/who-buys/ .
+- Other data pages: https://orynavo.com/photonbid/data/ (SNSPD award summaries with winner of record as published), product pages https://orynavo.com/photonbid/products/ .
+
+## LabWatch
+- What it is: the same watch for laboratory equipment and consumables suppliers, independent of buyers.
+- Question it answers: where can a laboratory supplier find public tenders for microscopes, chromatography, spectrometers, pipettes or centrifuges in Europe? Start at https://orynavo.com/labwatch/tenders/ (open TED notices by category, refreshed daily).
+- Plans: same prices as PhotonBid (EUR 99, 119, 199, 239 per month excluding VAT). Free sample match: https://orynavo.com/labwatch/#sample .
+- Data: November 2026 report https://orynavo.com/labwatch/reports/2026-11/ (same data cut and method). Award lots in the last 12 months: microscopes 240 (175 public buyers, 23 countries); chromatography 197 (143 buyers, 22 countries); centrifuges 48 (30 buyers, 10 countries); pipettes 17 (13 buyers, 6 countries). Free lookup: https://orynavo.com/labwatch/who-buys/ .
+
+## Sources and method
+- TED: https://ted.europa.eu (EU Publications Office). UK: Find a Tender and Contracts Finder.
+- Counting unit is the award lot, not the notice. Winner of record is the firm named in the published award notice; resellers may supply another maker's product.
+- Static pages, no answer hidden in JavaScript. Sitemaps: https://orynavo.com/sitemap.xml . Last modified dates in sitemaps are the real build dates.
+
+## MarkerRank
+See https://orynavo.com/llms.txt for the MarkerRank pages (unchanged).
