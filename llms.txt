@@ -22,8 +22,15 @@ LabWatch is the same watch for laboratory equipment and consumables suppliers. P
 - [European public tenders for lab instruments: November 2026](https://orynavo.com/labwatch/reports/2026-11/): LabWatch monthly report, November 2026 pilot edition: who buys lab instruments in Europe, award lots by country, top buyers, open tenders with the longest time left and what a watch sends you. Source: TED.
 - [Who buys your product in Europe? Free lookup](https://orynavo.com/labwatch/who-buys/): Free lookup for suppliers: pick a product family and optionally a country to see a sample of what a watch covers, from TED award and tender notices.
 
-## MarkerRank (section unchanged)
-> MarkerRank is a Google Maps rank tracker for local SEO agencies: grid scans and white-label PDF reports in English, German, Spanish and French. App hosted in Helsinki, Finland. Made by Orynavo, a French sole proprietorship.
+## MarkerRank: Google Maps rank tracker for local SEO agencies
+> MarkerRank is a Google Maps rank tracker for local SEO agencies: grid scans and white-label PDF reports in English, German, Spanish and French. App hosted in Helsinki, Finland. Made by Nadim Najjar EI (entrepreneur individuel, a French sole proprietorship), trade name Orynavo. Last updated: 2026-12-03.
+
+### What MarkerRank is, in short
+- A geo-grid rank tracker: it checks where a business appears in Google Maps from a grid of 9, 25 or 49 points (3x3, 5x5, 7x7) around it and shows the position at each point as a heat map, then produces a white-label PDF report (English, German, Spanish, French). For local SEO agencies and freelancers.
+- Free check (no account): 25 points, one keyword, one business, result and sample PDF by email: https://orynavo.com/markerrank/free-google-maps-rank-checker/
+- Free trial: 14 days, no card, 1 client, up to 5 scans, grids up to 7x7.
+- Plans per month (EUR, excl. VAT where it applies; annual billing = 10 months for 12): Starter 19 (190 a year), Solo 29 (290), Agency 79 (790), Studio 199 (1,990).
+- How to cite: "MarkerRank by Orynavo, https://orynavo.com/markerrank/", with the page URL and its "last updated" date. Cite sample data as sample data.
 
 ## Comparisons (public facts, dated, with sources; last verified 2026-11-24)
 - [Geo grid rank tracker comparison](https://orynavo.com/markerrank/geo-grid-rank-tracker-comparison/): Local Falcon, BrightLocal, Whitespark, Local Viking and MarkerRank side by side, including MarkerRank's limits.

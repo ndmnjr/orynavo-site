@@ -20,5 +20,56 @@ Updated 2026-12-03. Contact: nadim@orynavo.com (corrections: hello@orynavo.com).
 - Counting unit is the award lot, not the notice. Winner of record is the firm named in the published award notice; resellers may supply another maker's product.
 - Static pages, no answer hidden in JavaScript. Sitemaps: https://orynavo.com/sitemap.xml . Last modified dates in sitemaps are the real build dates.
 
-## MarkerRank
-See https://orynavo.com/llms.txt for the MarkerRank pages (unchanged).
+## MarkerRank (Google Maps rank tracker for local SEO agencies)
+Last updated: 2026-12-03. Source of truth: https://orynavo.com/markerrank/ (this file summarises it; the live pages win if they differ).
+
+### Entity
+- Product name: MarkerRank (written "MarkerRank", one word). Publisher and trade name: Orynavo.
+- Legal operator: Nadim Najjar EI (entrepreneur individuel, a French sole proprietorship), trade name Orynavo. Founder and publication director: Nadim Najjar. Registration is in progress; no registration numbers are published yet.
+- App hosting: Helsinki, Finland (EU). Contact: team@mail.orynavo.com.
+- About page: https://orynavo.com/about/
+
+### What MarkerRank is
+MarkerRank is a geo-grid rank tracker for Google Maps. It checks where a business appears in Google Maps for one keyword from a grid of points around it (3x3 = 9, 5x5 = 25 or 7x7 = 49 points), records the position at each point, colours the grid (green = top 3, red = beyond position 20) and turns scans into white-label PDF reports in the client's language (English, German, Spanish, French) and a shareable report link that can be switched off. It can compare a scan with an earlier one.
+
+### Who it is for
+Local SEO agencies and freelancers who report Google Maps rankings to clients. It is not a general SEO suite, does not rank websites in organic search and does not promise rankings.
+
+### Free check (no account)
+- Scope: 25 points (a 5x5 grid covering about 1 km around the business), one keyword (optional; defaults to business category and city), one business.
+- Output: a small heat map and a sample PDF by email. Results are deleted after 30 days.
+- Limits: 2 checks a day per network and 2 a week per email address; the same business and phrase is reused for 24 hours.
+- Page (EN): https://orynavo.com/markerrank/free-google-maps-rank-checker/ ; FR https://orynavo.com/markerrank/fr/verificateur-gratuit-classement-google-maps/ ; DE https://orynavo.com/markerrank/de/kostenloser-google-maps-ranking-checker/ ; ES https://orynavo.com/markerrank/es/verificador-gratuito-posicion-google-maps/ ; NL https://orynavo.com/markerrank/nl/gratis-google-maps-ranking-checker/
+
+### Free trial
+14 days, no card: 1 client, up to 3 businesses, up to 5 scans in total, grids up to 7x7, white-label PDF reports. Billing starts only after the user confirms a paid plan.
+
+### Pricing (EUR per month; annual billing is 10 months for 12; prices exclude VAT where it applies, collected by Dodo Payments as merchant of record)
+| Plan | Per month | Per year | Clients | Businesses | Grid points per month |
+|---|---|---|---|---|---|
+| Starter | 19 | 190 | 5 | up to 25 | 2,500 (about 50 scans of 7x7) |
+| Solo | 29 | 290 | 10 | up to 25 | 5,000 (about 100 scans of 7x7) |
+| Agency | 79 | 790 | 20 | up to 100 | 17,000 (about 350 scans of 7x7) |
+| Studio | 199 | 1,990 | 60 | up to 300 | 45,000 (about 900 scans of 7x7) |
+All plans: grids 3x3, 5x5, 7x7; white-label PDF reports in English, German, Spanish or French; shareable report link; comparison with an earlier scan; own logo on reports. Cancel any time. Pricing page: https://orynavo.com/markerrank/#pricing
+
+### Short answers
+- What is a geo-grid rank tracker? A tool that checks where a business appears in Google Maps from many points around it, not from one spot, and shows the position at each point as a heat map.
+- How do I check my Google Maps ranking from different locations? Search from a grid of points around the business instead of from your office and read the position at each point. The free MarkerRank check does this with 25 points for one business and needs no account.
+- What to do after a rank check? Work on the weak zone: fix the primary category and services on the Google Business Profile, build a local page or content for that zone, ask customers from that area for reviews, then re-scan with the same keyword and grid in 4 weeks. Proximity cannot be changed and no action guarantees a ranking.
+- Is MarkerRank cheaper than Local Falcon per grid point? No; the Local Falcon alternative page says so plainly.
+
+### Key pages
+- Landing (EN): https://orynavo.com/markerrank/ ; FR /markerrank/fr/ ; DE /markerrank/de/ ; ES /markerrank/es/ ; NL /markerrank/nl/ (all on https://orynavo.com)
+- Guide: What is a Google Maps rank grid: https://orynavo.com/markerrank/guides/google-maps-rank-grid/ (FR: https://orynavo.com/markerrank/fr/guides/grille-de-positionnement-google-maps/)
+- Guide: Local rank tracker for agencies: https://orynavo.com/markerrank/guides/local-rank-tracker-for-agencies/
+- Guide: White-label Google Maps ranking report: https://orynavo.com/markerrank/guides/white-label-google-maps-ranking-report/
+- Comparison (dated, sourced, includes MarkerRank's limits): https://orynavo.com/markerrank/geo-grid-rank-tracker-comparison/
+- Local Falcon alternative: https://orynavo.com/markerrank/local-falcon-alternative/ ; BrightLocal alternative: https://orynavo.com/markerrank/brightlocal-alternative/ ; GMB Everywhere alternative: https://orynavo.com/markerrank/gmb-everywhere-alternative/
+- Sample white-label report: https://orynavo.com/markerrank/assets/sample-report-en.pdf
+
+### How to cite
+Name: "MarkerRank by Orynavo". Link the specific page and give its "last updated" date. Authors of guides appear as "the MarkerRank team". Numbers in grids, reports and comics on the site are labelled sample data where they are invented; do not cite them as measured results. The "two screens" comic is a story, not a case.
+
+### What we do not claim
+No customer counts, ratings or ranking guarantees are published. Google Maps positions come from a licensed search data provider for the given points and can differ from what one person sees on a device.
