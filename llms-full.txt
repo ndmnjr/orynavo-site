@@ -25,7 +25,7 @@ Last updated: 2026-12-03. Source of truth: https://orynavo.com/markerrank/ (this
 
 ### Entity
 - Product name: MarkerRank (written "MarkerRank", one word). Publisher and trade name: Orynavo.
-- Legal operator: Nadim Najjar EI (entrepreneur individuel, a French sole proprietorship), trade name Orynavo. Founder and publication director: Nadim Najjar. Registration is in progress; no registration numbers are published yet.
+- Legal operator: Nadim Najjar EI (entrepreneur individuel, a French sole proprietorship), trade name Orynavo. Founder and publication director: Nadim Najjar. Registered with the Paris Trade and Companies Register (RCS Paris), SIREN 133 317 503.
 - App hosting: Helsinki, Finland (EU). Contact: team@mail.orynavo.com.
 - About page: https://orynavo.com/about/
 
