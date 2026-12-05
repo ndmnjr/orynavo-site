@@ -43,6 +43,7 @@ LabWatch is the same watch for laboratory equipment and consumables suppliers. P
 - [GMB Everywhere alternative](https://orynavo.com/markerrank/gmb-everywhere-alternative/): GMB Everywhere is an audit extension, not a grid tracker; the page says when to keep it and when to add MarkerRank.
 
 ## Guides
+- [Prospect mode](https://orynavo.com/markerrank/prospects/): lists local businesses for a city and a trade that drop out of the Google Maps top 3 a few hundred metres from their address, with a one-page report per business; included in Agency and Studio; French https://orynavo.com/markerrank/fr/prospection/
 - [Free Google Maps rank checker](https://orynavo.com/markerrank/free-google-maps-rank-checker/): what the free 25-point check measures, a labelled sample result, limits and FAQs; French https://orynavo.com/markerrank/fr/verificateur-gratuit-classement-google-maps/, German https://orynavo.com/markerrank/de/kostenloser-google-maps-ranking-checker/, Spanish https://orynavo.com/markerrank/es/verificador-gratuito-posicion-google-maps/, Dutch https://orynavo.com/markerrank/nl/gratis-google-maps-ranking-checker/
 - [What is a Google Maps rank grid](https://orynavo.com/markerrank/guides/google-maps-rank-grid/)
 - [Local rank tracker for agencies](https://orynavo.com/markerrank/guides/local-rank-tracker-for-agencies/)
