@@ -1,6 +1,6 @@
 # Orynavo
 
-> Orynavo publishes three independent products by Nadim Najjar (founder, French sole proprietorship, Paris): PhotonBid (public tender watch for photonics suppliers), LabWatch (public tender watch for laboratory equipment suppliers) and MarkerRank (Google Maps rank tracker for local SEO agencies). This file was updated on 2026-12-03. Full detail for LLMs: https://orynavo.com/llms-full.txt
+> Orynavo publishes three independent products by Nadim Najjar (founder, French sole proprietorship, Paris): PhotonBid (public tender watch for photonics suppliers), LabWatch (public tender watch for laboratory equipment suppliers) and MarkerRank (Google Maps rank tracker for local SEO agencies). This file was updated on 2026-12-07. Full detail for LLMs: https://orynavo.com/llms-full.txt
 
 ## PhotonBid: public tenders for photonics (lasers, optics, spectrometers, SNSPD detectors)
 PhotonBid reads public tender notices on TED (EU) and, on UK plans, Find a Tender and Contracts Finder, and emails open tenders that match a supplier's catalogue. Plans from EUR 99 a month excluding VAT; a free sample match comes first.
@@ -8,6 +8,7 @@ PhotonBid reads public tender notices on TED (EU) and, on UK plans, Find a Tende
 - [Photonics tenders in Europe: lasers and optics](https://orynavo.com/photonbid/tenders/): 8 categories of open EU public tenders for photonics equipment on TED: 85 notices with deadlines, buyers and original links.
 - [Public tenders for lasers in Europe](https://orynavo.com/photonbid/tenders/lasers/): 57 open EU public tenders for lasers and laser systems on TED, closing 4 Dec 2026 to 18 Jan 2027. Buyers, CPV codes and links to each original notice.
 - [Photonics product pages: SNSPD, lasers, optics, spectrometers](https://orynavo.com/photonbid/products/): Open public tenders and verified award history for SNSPD and single photon detectors, lasers, optics and spectrometers in Europe and the UK.
+- [How photonics and laser suppliers find matching EU tenders](https://orynavo.com/photonbid/guides/how-photonics-laser-suppliers-find-matching-eu-tenders/): TED, CPV codes, national portals, why keyword alerts miss lots, and a manual weekly routine; PhotonBid is one option.
 - [How to Find Photonics Tenders on TED and National Portals](https://orynavo.com/photonbid/guides/find-photonics-tenders-ted-national-portals/): Where photonics tenders are published and how to search them: TED settings, CPV codes, title keywords, UK portals and national feeds in IT, PL, DE and CH.
 - [Award data pages for photonics suppliers](https://orynavo.com/photonbid/data/): Summaries of published award notices for SNSPD and single photon detectors: who bought, who won, values as published and links to every notice.
 - [European public tenders for lasers and spectrometers: November 2026](https://orynavo.com/photonbid/reports/2026-11/): PhotonBid monthly report, November 2026 pilot edition: who buys lasers and spectrometers in Europe, award lots by country, top buyers, open tenders with the longest time left and what a watch sends you. Source: TED.
@@ -20,6 +21,7 @@ LabWatch is the same watch for laboratory equipment and consumables suppliers. P
 - [LabWatch home: laboratory tender screening](https://orynavo.com/labwatch/): LabWatch by Orynavo prepares independent, sourced opportunity briefs for laboratory instrument suppliers from public tender notices.
 - [Lab equipment tenders in Europe: open TED notices](https://orynavo.com/labwatch/tenders/): 17 categories of open EU public tenders for laboratory equipment on TED: 553 notices with deadlines, buyers and original links.
 - [European public tenders for lab instruments: November 2026](https://orynavo.com/labwatch/reports/2026-11/): LabWatch monthly report, November 2026 pilot edition: who buys lab instruments in Europe, award lots by country, top buyers, open tenders with the longest time left and what a watch sends you. Source: TED.
+- [How lab equipment suppliers find matching EU tenders](https://orynavo.com/labwatch/guides/how-lab-equipment-suppliers-find-matching-eu-tenders/): TED, CPV codes, national portals, why keyword alerts miss lab lots, and a manual weekly routine; LabWatch is one option.
 - [Who buys your product in Europe? Free lookup](https://orynavo.com/labwatch/who-buys/): Free lookup for suppliers: pick a product family and optionally a country to see a sample of what a watch covers, from TED award and tender notices.
 
 ## MarkerRank: Google Maps rank tracker for local SEO agencies
