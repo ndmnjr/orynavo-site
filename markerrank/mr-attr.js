@@ -33,7 +33,12 @@
       var a = links[i], u;
       try { u = new URL(a.getAttribute('href'), location.href); } catch (e) { continue; }
       if (u.hostname !== APP) continue;
-      ['src', 'med', 'camp', 'cont', 'gclid', 'ref'].forEach(function (k) { if (out[k]) u.searchParams.set(k, out[k]); else u.searchParams.delete(k); });
+      var o2 = out;
+      if (out.src === 'direct' && u.pathname.indexOf('/free-check') === 0 && clean(u.searchParams.get('utm_source') || '')) {
+        // a landing CTA carries its own utm_* tags and this page view has no campaign: keep the link's own tags (src=direct would hide utm_source in the app)
+        o2 = { src: clean(u.searchParams.get('utm_source')), med: clean(u.searchParams.get('utm_medium') || ''), camp: clean(u.searchParams.get('utm_campaign') || ''), cont: clean(u.searchParams.get('utm_content') || ''), gclid: out.gclid, ref: out.ref };
+      }
+      ['src', 'med', 'camp', 'cont', 'gclid', 'ref'].forEach(function (k) { if (o2[k]) u.searchParams.set(k, o2[k]); else u.searchParams.delete(k); });
       a.setAttribute('href', u.toString());
     }
   }
