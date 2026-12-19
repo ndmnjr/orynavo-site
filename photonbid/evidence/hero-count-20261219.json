@@ -1,15 +1,14 @@
 {
-  "claim": "At least 14 laser and photonic equipment tenders were published by public buyers in the EU and UK in November 2026.",
-  "claim_kind": "floor (at least 14), not a total",
+  "claim": "At least 13 laser and photonic equipment tenders were published by public buyers in the EU and UK in November 2026.",
+  "claim_kind": "floor (at least 13), not a total",
   "page": "https://orynavo.com/photonbid/",
   "evidence_date": "2026-12-19",
   "period": "2026-11-01 to 2026-11-30 (publication date)",
   "sources": [
-    "TED (EU), 13 notices",
-    "Find a Tender (UK), 1 notice (not on TED)"
+    "TED (EU), 13 notices"
   ],
-  "query": "Notices from TED and Find a Tender with publication date 1 to 30 November 2026, taken from the PhotonBid tender database, whose lots were matched to lasers, photonic instruments or time tagging (plus a title check over all notices of the month), each read by hand. Kept only when the notice buys a laser, a photonic instrument or a laser process or laser component system. Removed: medical, printing, industrial cutting and welding, survey lidar and general laboratory notices. Notices matched to other categories, below threshold purchases and notices our sources missed are not counted, so the figure is a floor.",
-  "count": 14,
+  "query": "Contract notices from TED with publication date 1 to 30 November 2026, taken from the PhotonBid tender database, whose lots were matched to lasers, photonic instruments or time tagging (plus a title check over all notices of the month), each read by hand. Kept only when the notice buys a laser, a photonic instrument or a laser process or laser component system. Removed: medical, printing, industrial cutting and welding, survey lidar and general laboratory notices. Notices matched to other categories, below threshold purchases and notices our sources missed are not counted, so the figure is a floor.",
+  "count": 13,
   "notices": [
     {
       "notice_id": "772075-2026",
@@ -100,15 +99,6 @@
       "buyer": "UPV/EHU - Universidad del País Vasco - Vicerrectorado de Investigación de la UPV/EHU",
       "title": "Suministro de un peine de frecuencias óptico financiado por MCIU/ AEI /10.13039/501100011033 / UE, FEDER y por la Diputación Foral de Bizkaia para el proyecto Bizkaia Industrial Quantum – Hub.",
       "url": "https://ted.europa.eu/en/notice/-/detail/806779-2026"
-    },
-    {
-      "notice_id": "110091-2026",
-      "source": "Find a Tender (UK)",
-      "country": "GB",
-      "published": "2026-11-20",
-      "buyer": "University of Glasgow",
-      "title": "PURCH2932 Provision of Laser Drilling and Patterning System",
-      "url": "https://www.find-tender.service.gov.uk/Notice/110091-2026"
     },
     {
       "notice_id": "808528-2026",
