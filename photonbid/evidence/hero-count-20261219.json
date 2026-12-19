@@ -1,0 +1,142 @@
+{
+  "claim": "At least 14 laser and photonic equipment tenders were published by public buyers in the EU and UK in November 2026.",
+  "claim_kind": "floor (at least 14), not a total",
+  "page": "https://orynavo.com/photonbid/",
+  "evidence_date": "2026-12-19",
+  "period": "2026-11-01 to 2026-11-30 (publication date)",
+  "sources": [
+    "TED (EU), 13 notices",
+    "Find a Tender (UK), 1 notice (not on TED)"
+  ],
+  "query": "Notices from TED and Find a Tender with publication date 1 to 30 November 2026, taken from the PhotonBid tender database, whose lots were matched to lasers, photonic instruments or time tagging (plus a title check over all notices of the month), each read by hand. Kept only when the notice buys a laser, a photonic instrument or a laser process or laser component system. Removed: medical, printing, industrial cutting and welding, survey lidar and general laboratory notices. Notices matched to other categories, below threshold purchases and notices our sources missed are not counted, so the figure is a floor.",
+  "count": 14,
+  "notices": [
+    {
+      "notice_id": "772075-2026",
+      "source": "TED",
+      "country": "ES",
+      "published": "2026-11-06",
+      "buyer": "Rectorado de la Universitat Politècnica de València",
+      "title": "Suministro, instalación y puesta en funcionamiento de un analizador de redes ópticas",
+      "url": "https://ted.europa.eu/en/notice/-/detail/772075-2026"
+    },
+    {
+      "notice_id": "791383-2026",
+      "source": "TED",
+      "country": "PL",
+      "published": "2026-11-13",
+      "buyer": "Politechnika Śląska",
+      "title": "Platforma przygotowania powierzchni, laserowego znakowania próbek i elementów oraz post processing, znak sprawy: DZPZ.282.77.2026.AP",
+      "url": "https://ted.europa.eu/en/notice/-/detail/791383-2026"
+    },
+    {
+      "notice_id": "792247-2026",
+      "source": "TED",
+      "country": "DE",
+      "published": "2026-11-13",
+      "buyer": "Leibniz-Institut für Oberflächenmodifizierung e.V.",
+      "title": "Kauf, Lieferung und Installation eines Femtosekunden-Laser-Systems",
+      "url": "https://ted.europa.eu/en/notice/-/detail/792247-2026"
+    },
+    {
+      "notice_id": "792918-2026",
+      "source": "TED",
+      "country": "ES",
+      "published": "2026-11-16",
+      "buyer": "Rectorado de la Universitat Politècnica de València",
+      "title": "Suministro de laser comb source (x2): una fuente laser generadora de un peine de frecuencias en banda c y de una fuente laser generadora de un peine de frecuencias en banda o (UPV21) para la pilot line de la UPV",
+      "url": "https://ted.europa.eu/en/notice/-/detail/792918-2026"
+    },
+    {
+      "notice_id": "795963-2026",
+      "source": "TED",
+      "country": "DE",
+      "published": "2026-11-16",
+      "buyer": "Ludwig-Maximilians-Universität München",
+      "title": "Beschaffung eines Hochleistungs-Femtosekunden-Lasersystems",
+      "url": "https://ted.europa.eu/en/notice/-/detail/795963-2026"
+    },
+    {
+      "notice_id": "800821-2026",
+      "source": "TED",
+      "country": "FR",
+      "published": "2026-11-18",
+      "buyer": "INSTITUT D'OPTIQUE GRADUATE SCHOOL",
+      "title": "Acquisition d'un système laser titane:saphir (Ti:Sa) continu accordable adressant une transition atomique du 87Rb autour de 741 nm, et de son laser de pompe associé",
+      "url": "https://ted.europa.eu/en/notice/-/detail/800821-2026"
+    },
+    {
+      "notice_id": "801473-2026",
+      "source": "TED",
+      "country": "ES",
+      "published": "2026-11-18",
+      "buyer": "Presidencia de la Agencia Estatal de Meteorología",
+      "title": "Suministro de repuestos para el Programa de Vigilancia Atmosférica Global del Centro de Investigación Atmosférica de Izaña",
+      "url": "https://ted.europa.eu/en/notice/-/detail/801473-2026"
+    },
+    {
+      "notice_id": "804743-2026",
+      "source": "TED",
+      "country": "FR",
+      "published": "2026-11-19",
+      "buyer": "Centre National de la Recherche Scientifique Délégation Ile de France Gif sur Yvette",
+      "title": "Fourniture, livraison, installation, mise en service et formation d’un système de dépôt par ablation laser pulsé (PLD) pour le dépôt de couches minces compatible avec une caractérisation in-situ par spectroscopie Raman pour le LAF CNRS.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/804743-2026"
+    },
+    {
+      "notice_id": "804877-2026",
+      "source": "TED",
+      "country": "RO",
+      "published": "2026-11-19",
+      "buyer": "INSTITUTUL NATIONAL DE CERCETARE-DEZVOLTARE PENTRU FIZICA LASERILOR, PLASMEI SI RADIATIEI",
+      "title": "FIBRE OPTICE PENTRU CERCETARE INDUSTRIALĂ ÎN DOMENIUL SISTEMELOR LASER DE MARE PUTERE",
+      "url": "https://ted.europa.eu/en/notice/-/detail/804877-2026"
+    },
+    {
+      "notice_id": "806779-2026",
+      "source": "TED",
+      "country": "ES",
+      "published": "2026-11-19",
+      "buyer": "UPV/EHU - Universidad del País Vasco - Vicerrectorado de Investigación de la UPV/EHU",
+      "title": "Suministro de un peine de frecuencias óptico financiado por MCIU/ AEI /10.13039/501100011033 / UE, FEDER y por la Diputación Foral de Bizkaia para el proyecto Bizkaia Industrial Quantum – Hub.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/806779-2026"
+    },
+    {
+      "notice_id": "110091-2026",
+      "source": "Find a Tender (UK)",
+      "country": "GB",
+      "published": "2026-11-20",
+      "buyer": "University of Glasgow",
+      "title": "PURCH2932 Provision of Laser Drilling and Patterning System",
+      "url": "https://www.find-tender.service.gov.uk/Notice/110091-2026"
+    },
+    {
+      "notice_id": "808528-2026",
+      "source": "TED",
+      "country": "DE",
+      "published": "2026-11-20",
+      "buyer": "Universität Stuttgart",
+      "title": "10-Kanal Timetagger",
+      "url": "https://ted.europa.eu/en/notice/-/detail/808528-2026"
+    },
+    {
+      "notice_id": "815652-2026",
+      "source": "TED",
+      "country": "BE",
+      "published": "2026-11-24",
+      "buyer": "Universiteit Gent",
+      "title": "200mm/300mm wafer-level burn-in system for semiconductor lasers",
+      "url": "https://ted.europa.eu/en/notice/-/detail/815652-2026"
+    },
+    {
+      "notice_id": "818678-2026",
+      "source": "TED",
+      "country": "DE",
+      "published": "2026-11-25",
+      "buyer": "Fraunhofer-Gesellschaft - Einkauf B12",
+      "title": "Lightwave Component Analyzer_HHI-13 - PR1315474-3220-P",
+      "url": "https://ted.europa.eu/en/notice/-/detail/818678-2026"
+    }
+  ],
+  "corrections": "hello@orynavo.com"
+}
