@@ -9,11 +9,13 @@ Updated 2026-12-07. Contact: nadim@orynavo.com (corrections: hello@orynavo.com).
 - Data (published 2 December 2026): November 2026 report https://orynavo.com/photonbid/reports/2026-11/ . Data cut: award notices to 20 November 2026, open tenders to 30 November 2026. Awards are counted by lot from TED notices published 1 December 2025 to 20 November 2026: lasers 74 award lots from 44 public buyers in 11 countries; spectrometers 79 award lots from 57 public buyers in 11 countries. Germany 37, France 15 and Poland 9 laser lots. The November figures are a partial month. Free lookup: https://orynavo.com/photonbid/who-buys/ .
 - Other data pages: https://orynavo.com/photonbid/data/ (award data pages, none published at the moment), product pages https://orynavo.com/photonbid/products/ .
 - Guide: how photonics and laser suppliers find matching EU tenders (TED, CPV codes, national portals, why keyword alerts miss lots, a manual weekly routine; PhotonBid is one option): https://orynavo.com/photonbid/guides/how-photonics-laser-suppliers-find-matching-eu-tenders/
+- Guide: where to find open EU public tenders for lasers, optics and photonics (live list, seven tenders read on TED on 24 Dec 2026 with deadlines): https://orynavo.com/photonbid/guides/open-eu-tenders-lasers-optics-photonics/
 
 ## LabWatch
 - What it is: the same watch for laboratory equipment and consumables suppliers, independent of buyers.
 - Question it answers: where can a laboratory supplier find public tenders for microscopes, chromatography, spectrometers, pipettes or centrifuges in Europe? Start at https://orynavo.com/labwatch/tenders/ (open TED notices by category, refreshed daily).
 - Guide: how lab equipment suppliers find matching EU tenders (same structure, LabWatch is one option): https://orynavo.com/labwatch/guides/how-lab-equipment-suppliers-find-matching-eu-tenders/ ; guides index https://orynavo.com/labwatch/guides/
+- Guide: where lab equipment suppliers find open EU tenders (live list, eight tenders read on TED on 24 Dec 2026 with deadlines): https://orynavo.com/labwatch/guides/open-eu-tenders-lab-equipment/
 - Plans: same prices as PhotonBid (EUR 99, 119, 199, 239 per month excluding VAT). Free sample match: https://orynavo.com/labwatch/#sample .
 - Data: November 2026 report https://orynavo.com/labwatch/reports/2026-11/ (same data cut and method). Award lots in the last 12 months: microscopes 240 (175 public buyers, 23 countries); chromatography 197 (143 buyers, 22 countries); centrifuges 48 (30 buyers, 10 countries); pipettes 17 (13 buyers, 6 countries). Free lookup: https://orynavo.com/labwatch/who-buys/ .
 
